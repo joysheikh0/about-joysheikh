@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Blog | MD. Naimur Rahaman Joy</title>
+
+    <meta name="description"
+        content="Explore articles, thoughts, stories and experiences by MD. Naimur Rahaman Joy.">
+
+    <meta name="author" content="MD. Naimur Rahaman Joy">
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical"
+        href="https://about-joysheikh.vercel.app/blog/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+        content="My Blog | MD. Naimur Rahaman Joy">
+    <meta property="og:description"
+        content="Explore my articles, stories and experiences.">
+    <meta property="og:url"
+        content="https://about-joysheikh.vercel.app/blog/">
+    <meta property="og:image"
+        content="https://about-joysheikh.vercel.app/profile.jpg">
+    <meta property="og:site_name"
+        content="MD. Naimur Rahaman Joy">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="blog.css">
+</head>
+
+<body class="blog-page">
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <div class="container">
+
+            <div class="profile-image">
+                <a href="../index.html">
+                    <img src="../profile.jpg"
+                        alt="MD. Naimur Rahaman Joy">
+                </a>
+            </div>
+
+            <div class="profile-info">
+                <h1>MD. Naimur Rahaman Joy</h1>
+                <p>Personal Profile &amp; Experience</p>
+            </div>
+
+            <button
+                class="inner-menu-toggle"
+                id="innerMenuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="innerNavigation">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+        </div>
+
+        <nav
+            class="inner-navigation"
+            id="innerNavigation"
+            aria-label="Main navigation"
+            aria-hidden="true">
+
+            <a href="../index.html">Home</a>
+            <a href="../projects/index.html">Projects</a>
+            <a href="./index.html" aria-current="page">Blog</a>
+            <a href="../travel/index.html">Travel &amp; Gallery</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#contact">Contact</a>
+
+        </nav>
+
+        <nav class="navigation" aria-label="Home sections">
+            <a href="../index.html#home">Home</a>
+            <a href="../index.html#about">About</a>
+            <a href="../index.html#experience">Experience</a>
+            <a href="../index.html#updates">Updates</a>
+            <a href="../index.html#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+
+    <main>
+
+        <!-- BLOG INTRO -->
+
+        <section class="hero">
+
+            <div class="container">
+
+                <p class="welcome">MY BLOG</p>
+
+                <h2>Stories, Thoughts &amp; Experiences</h2>
+
+                <p>
+                    A collection of my thoughts, ideas,
+                    experiences and stories.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- BLOG CONTENT -->
+
+        <section class="section">
+
+            <div class="container">
+
+                <div class="blog-section-heading">
+
+                    <div>
+                        <p class="section-label">ARTICLES & STORIES</p>
+                        <h2>
+                            Explore My Blog
+                        </h2>
+                    </div>
+
+                    <p id="blogCount" class="blog-count">
+                        0 Articles
+                    </p>
+
+                </div>
+
+
+                <!-- SEARCH -->
+
+                <div class="blog-toolbar">
+
+                    <div class="blog-search">
+
+                        <i class="fa-solid fa-magnifying-glass"
+                            aria-hidden="true"></i>
+
+                        <input
+                            type="search"
+                            id="blogSearch"
+                            placeholder="Search articles..."
+                            aria-label="Search blog articles">
+
+                    </div>
+
+                    <!-- CATEGORY FILTER -->
+
+                    <div class="blog-categories"
+                        id="blogCategories">
+
+                        <button class="blog-category active"
+                            type="button"
+                            data-category="all"
+                            aria-pressed="true">
+                            All
+                        </button>
+
+                        <button class="blog-category"
+                            type="button"
+                            data-category="personal"
+                            aria-pressed="false">
+                            Personal
+                        </button>
+
+                        <button class="blog-category"
+                            type="button"
+                            data-category="technology"
+                            aria-pressed="false">
+                            Technology
+                        </button>
+
+                        <button class="blog-category"
+                            type="button"
+                            data-category="travel"
+                            aria-pressed="false">
+                            Travel
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- BLOG GRID -->
+
+                <div class="blog-grid"
+                    id="blogGrid">
+
+                    <!-- Blog cards will be rendered by blog.js -->
+
+                </div>
+
+
+                <!-- EMPTY STATE -->
+
+                <div class="blog-empty"
+                    id="blogEmpty">
+
+                    <i class="fa-regular fa-newspaper"></i>
+
+                    <h3>No Articles Yet</h3>
+
+                    <p>
+                        New articles and stories will be published here.
+                        Stay tuned for updates!
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+    <!-- CONNECT WITH ME -->
+
+    <section id="connect" class="section social-section">
+
+        <div class="container">
+
+            <p class="section-label">CONNECT WITH ME</p>
+
+            <h2>Follow My Journey</h2>
+
+            <p class="section-text">
+                You can also find me on my social media profiles.
+            </p>
+
+            <div class="social-links">
+
+                <a href="https://www.facebook.com/mr.joysheikh0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                    <span class="social-icon facebook-icon">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </span>
+
+                    <span>
+                        <strong>Facebook</strong>
+                        <small>@mr.joysheikh0</small>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.instagram.com/mr.joysheikh0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                    <span class="social-icon instagram-icon">
+                        <i class="fa-brands fa-instagram"></i>
+                    </span>
+
+                    <span>
+                        <strong>Instagram</strong>
+                        <small>@mr.joysheikh0</small>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.linkedin.com/in/joysheikh"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                    <span class="social-icon linkedin-icon">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </span>
+
+                    <span>
+                        <strong>LinkedIn</strong>
+                        <small>/in/joysheikh</small>
+                    </span>
+
+                </a>
+
+
+                <a href="https://www.youtube.com/@mr.joysheikh0"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="social-card">
+
+                    <span class="social-icon youtube-icon">
+                        <i class="fa-brands fa-youtube"></i>
+                    </span>
+
+                    <span>
+                        <strong>YouTube</strong>
+                        <small>@mr.joysheikh0</small>
+                    </span>
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div class="container">
+
+            <p>
+                © 2026 MD. Naimur Rahaman Joy.
+                All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- CONTACT WIDGET -->
+
+    <div class="contact-widget" id="contactWidget">
+
+        <div class="contact-menu"
+            id="contactMenu"
+            aria-hidden="true">
+
+            <a href="https://wa.me/8801956286612"
+                class="contact-option whatsapp-option"
+                target="_blank"
+                rel="noopener noreferrer">
+
+                <span class="contact-option-icon">◉</span>
+                <span>WhatsApp Me</span>
+
+            </a>
+
+            <a href="mailto:hello.joysheikh@gmail.com"
+                class="contact-option email-option">
+
+                <span class="contact-option-icon">✉</span>
+                <span>Email Me</span>
+
+            </a>
+
+            <div class="assistant-option"
+                title="AI Assistant - Coming Soon"
+                aria-label="AI Assistant - Coming Soon"
+                role="img">
+
+                <span class="assistant-text">Assistant</span>
+
+            </div>
+
+        </div>
+
+        <button
+            class="contact-toggle"
+            id="contactToggle"
+            type="button"
+            aria-label="Open contact options"
+            aria-expanded="false"
+            aria-controls="contactMenu">
+
+            <span class="contact-toggle-icon">✉</span>
+
+        </button>
+
+    </div>
+
+
+    <!-- JAVASCRIPT -->
+
+    <script src="../script.js"></script>
+    <script src="../home-menu.js"></script>
+    <script src="blog.js"></script>
+    <script src="../bottom-gesture.js"></script>
+</body>
+
+</html>

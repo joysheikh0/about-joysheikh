@@ -135,6 +135,7 @@
             ]
             }
         </script>
+        
 
         <!-- ================================== -->
         <!-- FONT AWESOME -->
@@ -169,8 +170,50 @@
                     <p>Personal Profile &amp; Experience</p>
                 </div>
 
-            </div>
 
+<!-- Hamburger Menu -->
+
+<button
+    class="inner-menu-toggle"
+    id="innerMenuToggle"
+    type="button"
+    aria-label="Open navigation menu"
+    aria-expanded="false"
+    aria-controls="innerNavigation"
+>
+    <span></span>
+    <span></span>
+    <span></span>
+</button>
+
+<!-- End Hamburger Menu -->
+            </div>
+            <!-- Hamburger Navigation -->
+
+<nav
+    class="inner-navigation"
+    id="innerNavigation"
+    aria-label="Main navigation"
+    aria-hidden="true"
+>
+
+    <a href="./index.html">Home</a>
+
+    <a href="./projects/index.html">Projects</a>
+
+    <a href="./blog/index.html">Blog</a>
+
+    <a href="./travel/index.html">
+        Travel &amp; Gallery
+    </a>
+
+    <a href="#about">About</a>
+
+    <a href="#contact">Contact</a>
+
+</nav>
+
+<!-- End Hamburger Navigation -->
             <nav class="navigation">
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
@@ -604,6 +647,8 @@ aria-controls="contactMenu"
 
 
 <script src="script.js"></script>
+<script src="home-menu.js"></script>
+<!--    <script src="./bottom-gesture.js"></script> -->
 
 </body>
 </html>
