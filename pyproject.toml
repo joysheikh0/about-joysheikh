@@ -1,0 +1,17 @@
+
+[project]
+name = "about-joysheikh"
+version = "1.0.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "beautifulsoup4",
+    "itsdangerous",
+    "python-dotenv",
+    "psycopg[binary]",
+    "Pillow"
+]
+
+[tool.vercel]
+entrypoint = "app:app"

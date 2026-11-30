@@ -1571,3 +1571,319 @@ a {
     font-weight: 600;
     color: #526e7b;
 }
+
+
+/* =========================================
+   HOME PAGE HAMBURGER MENU
+========================================= */
+
+/* Menu Wrapper */
+
+.home-menu-wrapper {
+    position: relative;
+    flex-shrink: 0;
+    z-index: 1100;
+}
+
+
+/* Hamburger Button */
+
+.home-menu-toggle {
+    width: 46px;
+    height: 46px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #ffffff;
+    cursor: pointer;
+
+    transition:
+        background 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.home-menu-toggle:hover {
+    background: #f4f7ff;
+    border-color: #0066ff;
+    box-shadow: 0 4px 12px rgba(0, 102, 255, 0.10);
+}
+
+
+/* Hamburger Lines */
+
+.home-menu-toggle span {
+    width: 20px;
+    height: 2px;
+
+    display: block;
+
+    border-radius: 5px;
+
+    background: #344054;
+
+    transition:
+        transform 0.3s ease,
+        opacity 0.3s ease;
+}
+
+
+/* Active Hamburger Animation */
+
+.home-menu-wrapper.is-open
+.home-menu-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.home-menu-wrapper.is-open
+.home-menu-toggle span:nth-child(2) {
+    opacity: 0;
+}
+
+.home-menu-wrapper.is-open
+.home-menu-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+
+/* Dropdown Menu */
+
+.home-menu-dropdown {
+    position: absolute;
+
+    top: calc(100% + 12px);
+    right: 0;
+
+    width: 220px;
+
+    padding: 9px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 4px;
+
+    background: #ffffff;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+
+    box-shadow: 0 12px 35px rgba(15, 23, 42, 0.12);
+
+    opacity: 0;
+    visibility: hidden;
+
+    transform: translateY(-8px);
+
+    pointer-events: none;
+
+    transition:
+        opacity 0.25s ease,
+        visibility 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+/* Show Dropdown */
+
+.home-menu-wrapper.is-open
+.home-menu-dropdown {
+    opacity: 1;
+    visibility: visible;
+
+    transform: translateY(0);
+
+    pointer-events: auto;
+}
+
+
+/* Dropdown Links */
+
+.home-menu-dropdown a {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 13px;
+
+    border-radius: 8px;
+
+    color: #344054;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.home-menu-dropdown a i {
+    width: 18px;
+
+    color: #0066ff;
+
+    text-align: center;
+}
+
+.home-menu-dropdown a:hover {
+    background: #f0f5ff;
+    color: #0066ff;
+}
+
+
+/* Keyboard Focus */
+
+.home-menu-toggle:focus-visible,
+.home-menu-dropdown a:focus-visible {
+    outline: 3px solid rgba(0, 102, 255, 0.35);
+    outline-offset: 3px;
+}
+
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .home-menu-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+    .home-menu-dropdown {
+        width: 205px;
+        top: calc(100% + 10px);
+    }
+
+}
+
+
+/* =========================================
+   HOME PAGE - MATCH INNER PAGE HAMBURGER MENU
+========================================= */
+
+/* Hamburger Button */
+
+.inner-menu-toggle {
+    width: 44px;
+    height: 44px;
+
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 5px;
+
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    background: #fff;
+
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.inner-menu-toggle span {
+    width: 20px;
+    height: 2px;
+
+    background: #111827;
+    border-radius: 2px;
+
+    transition: transform 0.25s ease;
+}
+
+/* Hamburger → X */
+
+.inner-menu-toggle[aria-expanded="true"] span:first-child {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.inner-menu-toggle[aria-expanded="true"] span:nth-child(2) {
+    opacity: 0;
+}
+
+.inner-menu-toggle[aria-expanded="true"] span:last-child {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Navigation Menu */
+
+.inner-navigation {
+    display: none;
+
+    width: 90%;
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+    padding: 0 0 18px;
+
+    flex-direction: column;
+    gap: 4px;
+}
+
+/* Open Menu */
+
+.inner-navigation.is-visible {
+    display: flex;
+}
+
+/* Navigation Links */
+
+.inner-navigation a {
+    padding: 11px 14px;
+
+    color: #4b5563;
+
+    font-size: 14px;
+    font-weight: 600;
+
+    border-radius: 8px;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+/* Hover */
+
+.inner-navigation a:hover,
+.inner-navigation a.active {
+    color: #0066ff;
+    background: #eef4ff;
+}
+
+/* Accessibility */
+
+.inner-menu-toggle:focus-visible,
+.inner-navigation a:focus-visible {
+    outline: 3px solid rgba(0, 102, 255, 0.35);
+    outline-offset: 3px;
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .inner-menu-toggle {
+        width: 42px;
+        height: 42px;
+    }
+
+}
+/* Hide Normal Navigation While Hamburger Is Open */
+
+.header.menu-open .navigation {
+    display: none;
+}
